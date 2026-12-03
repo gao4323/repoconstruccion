@@ -1,5 +1,5 @@
 ### Enviar solicitud de vacaciones a la cola MQ (productor)
-POST http://localhost:8080/vacaciones/solicitud
+POST https://effective-system-5ggg4jpg5w6vf7r56-8080.app.github.dev/vacaciones/solicitud
 Content-Type: application/json
 
 {
@@ -14,4 +14,4 @@ Content-Type: application/json
 }
 
 ### Ver solicitudes recibidas por el consumidor
-GET http://localhost:8080/vacaciones/recibidas
+GET https://effective-system-5ggg4jpg5w6vf7r56-8080.app.github.dev/vacaciones/recibidas
