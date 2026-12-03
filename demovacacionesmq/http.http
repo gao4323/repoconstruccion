@@ -1,0 +1,17 @@
+### Enviar solicitud de vacaciones a la cola MQ (productor)
+POST http://localhost:8080/vacaciones/solicitud
+Content-Type: application/json
+
+{
+  "solicitante": "Gabriel Jara",
+  "area": "Sistemas",
+  "fechaSolicitud": "2026-12-03",
+  "periodos": [
+    { "fechaInicio": "2026-12-21", "fechaFin": "2026-12-31", "cantidadDias": 11, "motivo": "Fiestas de fin de año" },
+    { "fechaInicio": "2027-02-01", "fechaFin": "2027-02-07", "cantidadDias": 7,  "motivo": "Viaje familiar" },
+    { "fechaInicio": "2027-07-26", "fechaFin": "2027-07-30", "cantidadDias": 5,  "motivo": "Fiestas Patrias" }
+  ]
+}
+
+### Ver solicitudes recibidas por el consumidor
+GET http://localhost:8080/vacaciones/recibidas
